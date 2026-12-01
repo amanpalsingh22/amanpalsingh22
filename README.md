@@ -1,114 +1,61 @@
 <h1 align="center">Amanpal Singh</h1>
 
-<h3 align="center">Web Developer | JavaScript | TypeScript | React | Node.js</h3>
-
 <p align="center">
-  I build clean, responsive, and practical web applications with a focus on usability, readable code, and real-world project execution.
+  <b>Full-Stack & Mobile Developer</b> · React · Node.js · TypeScript · Kotlin · Unity
 </p>
 
 <p align="center">
-  <a href="https://amanpalsingh.in">
-    <img src="https://img.shields.io/badge/Portfolio-amanpalsingh.in-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:amanpalsingh878@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/amanpal-singh-">
-    <img src="https://img.shields.io/badge/LinkedIn-Amanpal_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/AmanpalSingh22">
-    <img src="https://img.shields.io/badge/LeetCode-AmanpalSingh22-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+  I build complete products end to end: web apps with real-time backends, native Android apps, and multiplayer games.
+</p>
+
+<p align="center">
+  <a href="https://amanpalsingh.in"><img src="https://img.shields.io/badge/Portfolio-amanpalsingh.in-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/amanpal-singh-"><img src="https://img.shields.io/badge/LinkedIn-Amanpal_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:amanpalsingh878@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/AmanpalSingh22"><img src="https://img.shields.io/badge/LeetCode-AmanpalSingh22-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
 ---
 
-## About
-
-I am a web developer focused on building full-stack web applications and improving my ability to write clean, maintainable, and production-ready code.
-
-My current work is centered around frontend development, backend APIs, responsive interfaces, project documentation, and deploying real applications that can be used and reviewed.
-
----
-
-## Core Skills
+## What I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,git,github,vscode" alt="HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,nodejs,express,mongodb,supabase,kotlin,androidstudio,unity,cs,git" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite, Node.js, Express, MongoDB, Supabase, Kotlin, Android Studio, Unity, C#, Git" />
 </p>
 
-| Area | Skills |
+| Area | Tools |
 | --- | --- |
-| Frontend | HTML, CSS, JavaScript, TypeScript, React, responsive UI |
-| Backend | Node.js, Express, REST APIs |
-| Database | MongoDB, data modeling basics |
-| Tools | Git, GitHub, VS Code, deployment workflows |
-| Practices | Clean code, reusable components, documentation, debugging |
+| **Web frontend** | React, Next.js, TypeScript, Tailwind CSS, Zustand, Framer Motion |
+| **Backend** | Node.js, Express, REST APIs, Socket.IO, JWT & Google sign-in |
+| **Data** | MongoDB / Mongoose, Room (SQLite), Supabase |
+| **Mobile** | Kotlin, Jetpack Compose, Hilt, React Native / Expo |
+| **Games** | Unity 6, C#, Phaser, online multiplayer |
+| **Shipping** | Vercel, Render, VPS + Nginx + PM2, automated tests |
 
 ---
 
-## Featured Projects
+## Featured projects
 
-| Project | Description | Tech / Focus | Links |
-| --- | --- | --- | --- |
-| **Portfolio** | Personal portfolio website showcasing my projects, skills, and web development work. | JavaScript, responsive design, personal branding | [Live Demo](https://amanpalsingh.in) \| [Source Code](https://github.com/amanpalsingh22/Portfolio) |
-| **Blog Space** | Blog platform for creating, reading, and managing posts with a structured web app flow. | TypeScript, content management, app structure | [Source Code](https://github.com/amanpalsingh22/Blog-space) |
-| **Chatter** | Chat application focused on messaging flow, user interaction, and app state. | JavaScript, communication UI, state handling | [Source Code](https://github.com/amanpalsingh22/Chatter) |
-| **URL Shortener** | Utility web app for shortening long URLs and managing generated links. | Forms, routing, utility app design | [Source Code](https://github.com/amanpalsingh22/url-shortner) |
+### 🌐 Web
 
----
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Chatter](https://github.com/amanpalsingh22/Chatter)** | Real-time chat app with group chats, shared notes, image uploads and Google sign-in. | React, Zustand, Socket.IO, Express, MongoDB, Cloudinary |
+| **[URL Shortener](https://github.com/amanpalsingh22/url-shortner)** | Link shortener with user accounts and a click-analytics dashboard. | React, Express, JWT, MongoDB |
+| **[Blog Space](https://github.com/amanpalsingh22/Blog-space)** | Full-stack blogging platform with a Markdown editor and authentication. | React, Vite, Express, MongoDB |
+| **[Portfolio](https://github.com/amanpalsingh22/Portfolio)** | My personal site, with a working contact form. → [amanpalsingh.in](https://amanpalsingh.in) | Next.js, Tailwind CSS, Framer Motion |
 
-## Current Focus
+### 📱 Mobile & games <sub>(in development, private for now)</sub>
 
-- Strengthening React and TypeScript fundamentals
-- Building cleaner full-stack applications with Node.js and Express
-- Improving project structure, documentation, and deployment quality
-- Creating portfolio-ready projects with clear use cases and polished presentation
-- Practicing problem solving through LeetCode
-
----
-
-## Learning Path
-
-```text
-React              -> reusable components and frontend architecture
-TypeScript         -> safer and more maintainable application code
-Node.js + Express  -> backend APIs and server-side logic
-MongoDB            -> database-backed application features
-Deployment         -> live, reviewable, portfolio-ready projects
-```
-
----
-
-## Coding Profiles
-
-<p>
-  <a href="https://leetcode.com/u/AmanpalSingh22">
-    <img src="https://img.shields.io/badge/LeetCode-AmanpalSingh22-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" />
-  </a>
-  <a href="https://github.com/amanpalsingh22">
-    <img src="https://img.shields.io/badge/GitHub-amanpalsingh22-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-</p>
-
----
-
-## Contact
-
-<p>
-  <a href="mailto:amanpalsingh878@gmail.com">
-    <img src="https://img.shields.io/badge/Email-amanpalsingh878%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/amanpal-singh-">
-    <img src="https://img.shields.io/badge/LinkedIn-Amanpal_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://amanpalsingh.in">
-    <img src="https://img.shields.io/badge/Portfolio-amanpalsingh.in-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **One Body** | Co-op physics party game for phones: 2–4 friends each control one limb of the same clumsy creature. 12 co-op jobs, online versus mode, 270+ automated tests. | Unity 6, C# |
+| **Wildroot** | Online monster-taming RPG with 115 creatures, real-time battles and races for up to 50 players. | TypeScript, Phaser, React, Drizzle ORM |
+| **Money Simulator** | Business and life simulation for Android with multiplayer seasons, auctions and leagues. | React Native, Expo, TypeScript |
+| **DayOS** | Android habit, mood and project-time tracker with cloud sync and backup. | Kotlin, Jetpack Compose, Room, Hilt |
 
 ---
 
 <p align="center">
-  <b>Building practical web applications and improving one project at a time.</b>
+  Open to full-stack and mobile developer roles. The quickest way to reach me is <a href="https://www.linkedin.com/in/amanpal-singh-">LinkedIn</a>.
 </p>
